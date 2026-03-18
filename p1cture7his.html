@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>p1cture7his — See Differently</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">p<span class="one">1</span>cture<span class="seven">7</span>his</a>
+  <ul class="nav-links">
+    <li><a href="#perspective">Perspective</a></li>
+    <li><a href="#stories">Stories</a></li>
+    <li><a href="#portraits">Portraits</a></li>
+    <li><a href="#fashion">Fashion</a></li>
+    <li><a href="#lusaka">Lusaka</a></li>
+    <li><a href="#articles">Essays</a></li>
+    <li><a href="#contact">Collaborate</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mob-nav" id="mobNav">
+  <button class="mob-close" onclick="toggleMenu()">Close ✕</button>
+  <a href="#perspective" onclick="toggleMenu()">Perspective</a>
+  <a href="#stories" onclick="toggleMenu()">Stories</a>
+  <a href="#portraits" onclick="toggleMenu()">Portraits</a>
+  <a href="#fashion" onclick="toggleMenu()">Fashion</a>
+  <a href="#lusaka" onclick="toggleMenu()">Lusaka</a>
+  <a href="#articles" onclick="toggleMenu()">Essays</a>
+  <a href="#contact" onclick="toggleMenu()">Collaborate</a>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════ -->
+<section id="home">
+  <div class="hero-left">
+    <img class="hero-left-img" src="Pictures/sunflower.jpeg" alt="Editorial portrait in Lusaka" />
+    <div class="hero-figure"></div>
+    <div class="film-strip">
+      <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
+      <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
+      <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
+    </div>
+    <div class="hero-left-text">
+      <div class="location-tag">Lusaka, Zambia — Est. Oct 2023</div>
+      <div class="big-year">2023</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-eyebrow">A Perspective Brand</div>
+    <h1 class="hero-title">
+      <span class="line-gold">SEE</span><br>
+      THE<br>
+      <span class="line-sky">WORLD</span><br>
+      DIFFERENTLY
+    </h1>
+    <p class="hero-statement">
+      p1cture7his is not about photography. It is about perspective. A visual journal of Lusaka's soul — raw, intentional, and alive.
+    </p>
+    <div class="hero-ctas">
+      <a href="#stories" class="btn-primary">View Stories</a>
+      <a href="#contact" class="btn-outline">Collaborate</a>
+    </div>
+  </div>
+
+  <div class="hero-numbers">
+    <div class="hero-stat reveal">
+      <div class="num c-gold">2023</div>
+      <div class="lbl">Founded in Lusaka</div>
+    </div>
+    <div class="hero-stat reveal reveal-delay-1">
+      <div class="num c-sky">7</div>
+      <div class="lbl">Minds Behind the Vision</div>
+    </div>
+    <div class="hero-stat reveal reveal-delay-2">
+      <div class="num c-grn">#1</div>
+      <div class="lbl">Goal — Zambia's Top Photo Brand</div>
+    </div>
+    <div class="hero-stat reveal reveal-delay-3">
+      <div class="num c-red">∞</div>
+      <div class="lbl">Vision Before Equipment</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PERSPECTIVE / ABOUT
+═══════════════════════════════════════ -->
+<section id="perspective">
+  <div class="about-text-col">
+    <div class="section-label reveal">About the Brand</div>
+    <h2 class="about-heading reveal reveal-delay-1">
+      Not a camera<br>brand. A<br><em>perspective</em><br>brand.
+    </h2>
+    <p class="about-body reveal reveal-delay-2">
+      Founded in October 2023 by Arthur Chipolomoka, p1cture7his was built on the belief that vision matters more than equipment. The brand started with almost nothing but a smartphone and an eye for the extraordinary within the ordinary.
+    </p>
+    <blockquote class="about-pull reveal reveal-delay-2">
+      "Every frame is a moment that made us stop and say: picture this."
+    </blockquote>
+    <p class="about-body reveal reveal-delay-3">
+      The work is urban, emotional, and intentional — drawn from real environments, real people, and real moments across Lusaka and beyond. This is not a gallery. This is a window into a way of seeing.
+    </p>
+
+    <div class="name-breakdown reveal">
+      <div class="name-row">
+        <div class="name-glyph c-offwhite">p</div>
+        <div class="name-desc"><strong>Picture This</strong><br>An invitation to see things differently. To pause, look again, and find meaning in the overlooked.</div>
+      </div>
+      <div class="name-row">
+        <div class="name-glyph c-gold">1</div>
+        <div class="name-desc"><strong>Number One</strong><br>The ambition to become Zambia's #1 photographic experience brand — not through volume, but through vision.</div>
+      </div>
+      <div class="name-row">
+        <div class="name-glyph c-sky">7</div>
+        <div class="name-desc"><strong>Seven Minds</strong><br>Seven people whose thoughts, perspectives, and spirits breathe life into every frame captured.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-visual reveal reveal-delay-1">
+    <div class="av-block av-main">
+      <img class="av-main-img" src="Pictures/perspective.png" alt="A perspective-driven photograph representing Lusaka" />
+    </div>
+    <div class="av-block av-accent">
+      <img class="av-accent-img" src="Pictures/about.jpeg" alt="A secondary visual accent for the about section" />
+      <div class="av-accent-text">VISION<br>BEFORE<br>TOOLS</div>
+    </div>
+    <div class="av-tag">Lusaka, Zambia</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STORIES / SERIES
+═══════════════════════════════════════ -->
+<section id="stories">
+  <div class="stories-header">
+    <div>
+      <div class="section-label reveal" style="margin-bottom:20px">Editorial Series</div>
+      <h2 class="stories-heading reveal reveal-delay-1">Stories &<br><span class="c-gold">Series</span></h2>
+    </div>
+    <div class="stories-sub reveal reveal-delay-2">Each series is a chapter.<br>Each photo, a sentence.</div>
+  </div>
+
+  <div class="series-grid">
+    <div class="series-card reveal">
+      <img class="series-card-bg s-seen" src="Pictures/SandJ.jpeg" alt="Series 01 — Seen & Unseen" />
+      <div class="series-card-overlay">
+        <div class="series-tag tag-blue">Vol. 01 — 2024</div>
+        <div class="series-title">Seen &<br>Unseen</div>
+        <p class="series-desc">A study in presence and invisibility. The people Lusaka walks past every day — and the worlds they carry silently within them.</p>
+      </div>
+      <div class="series-arrow">↗</div>
+    </div>
+
+    <div class="series-card reveal reveal-delay-1">
+      <img class="series-card-bg s-rosa" src="Pictures/rosa.jpeg" alt="Series 02 — The Rosa Chronicles" />
+      <div class="series-card-overlay">
+        <div class="series-tag tag-red">Vol. 02 — 2024</div>
+        <div class="series-title">The Rosa Chronicles</div>
+        <p class="series-desc">A character-driven visual story exploring identity, colour, and quiet defiance through the lens of fashion and self-expression.</p>
+      </div>
+      <div class="series-arrow">↗</div>
+    </div>
+
+    <div class="series-card reveal reveal-delay-2">
+      <img class="series-card-bg s-lusaka" src="Pictures/lusaka.jpeg" alt="Series 03 — Lusaka in Motion" />
+      <div class="series-card-overlay">
+        <div class="series-tag tag-green">Ongoing — 2023–Present</div>
+        <div class="series-title">Lusaka<br>in Motion</div>
+        <p class="series-desc">Streets, markets, corners and corridors. The city breathing, moving, living. An urban documentary without a script.</p>
+      </div>
+      <div class="series-arrow">↗</div>
+    </div>
+
+    <div class="series-card reveal reveal-delay-3">
+      <img class="series-card-bg s-portraits" src="Pictures/shadow.jpeg" alt="Series 04 — The Shadow Portraits" />
+      <div class="series-card-overlay">
+        <div class="series-tag tag-blue">Coming — 2025</div>
+        <div class="series-title">The Shadow<br>Portraits</div>
+        <p class="series-desc">Light sculpting identity. Portraits that go beyond posing into presence — where shadows reveal what light tries to hide.</p>
+      </div>
+      <div class="series-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PORTRAITS
+═══════════════════════════════════════ -->
+<section id="portraits">
+  <div class="portraits-intro">
+    <div class="section-label reveal">Human Stories</div>
+    <h2 class="reveal reveal-delay-1">Portraits</h2>
+    <p class="reveal reveal-delay-2">Not just faces. Worlds. Every portrait is a conversation between the photographer and the person who agreed to be seen — truly seen.</p>
+  </div>
+
+  <div class="portraits-grid reveal">
+    <div class="p-card pg-1">
+      <img class="p-card-bg pc-1" src="Pictures/light.jpeg" alt="Portrait: The Weight of Light" />
+      <div class="p-card-info"><div class="p-card-name">The Weight of Light</div></div>
+    </div>
+    <div class="p-card pg-2">
+      <img class="p-card-bg pc-2" src="Pictures/kamwala.jpeg" alt="Portrait: Golden Hour, Kamwala" />
+      <div class="p-card-info"><div class="p-card-name">Golden Hour, Kamwala</div></div>
+    </div>
+    <div class="p-card pg-3">
+      <img class="p-card-bg pc-3" src="Pictures/red2.jpeg" alt="Portrait: Owns the Red" />
+      <div class="p-card-info"><div class="p-card-name">Owns the red</div></div>
+    </div>
+    <div class="p-card pg-4">
+      <img class="p-card-bg pc-4" src="Pictures/quiet.jpeg" alt="Portrait: Garden of Quiet" />
+      <div class="p-card-info"><div class="p-card-name">Garden of Quiet</div></div>
+    </div>
+    <div class="p-card pg-5">
+      <img class="p-card-bg pc-5" src="Pictures/blue.jpeg" alt="Portrait: Blue Study No. 3" />
+      <div class="p-card-info"><div class="p-card-name">Blue Study No. 3</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FASHION
+═══════════════════════════════════════ -->
+<section id="fashion">
+  <div class="fashion-layout">
+    <div class="fashion-left">
+      <div class="section-label reveal" style="margin-bottom:20px">Character Fashion</div>
+      <h2 class="reveal reveal-delay-1">Fashion<br><span>with Soul</span></h2>
+      <p class="fashion-body reveal reveal-delay-2">
+        Not runway. Not luxury. Character fashion — where the clothing becomes part of the story, and the story becomes part of the city. Each piece chosen with intention, each frame composed like a page.
+      </p>
+      <div class="tag-row reveal reveal-delay-2">
+        <span class="tag-chip g">Bold Colour</span>
+        <span class="tag-chip b">Urban Texture</span>
+        <span class="tag-chip gr">Street Narrative</span>
+        <span class="tag-chip r">Intentional Styling</span>
+      </div>
+      <a href="#contact" class="btn-primary reveal reveal-delay-3">Book a Fashion Session</a>
+    </div>
+
+    <div class="fashion-right reveal reveal-delay-1">
+      <div class="f-img">
+        <img class="f-img-bg fi-1" src="Pictures/character.jpeg" alt="Fashion Character Study 01" />
+        <div class="f-label">Character Study 01</div>
+      </div>
+      <div class="f-img">
+        <img class="f-img-bg fi-2" src="Pictures/bluefashion.jpeg" alt="Fashion Blue Edit" />
+        <div class="f-label">Blue Edit</div>
+      </div>
+      <div class="f-img">
+        <img class="f-img-bg fi-3" src="Pictures/earth.png" alt="Fashion Earth Series" />
+        <div class="f-label">Earth Series</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     LUSAKA IN MOTION
+═══════════════════════════════════════ -->
+<section id="lusaka">
+  <div class="lusaka-header" style="padding-right:52px">
+    <div class="section-label reveal">Urban Documentary</div>
+    <h2 class="reveal reveal-delay-1">Lusaka<br><span>in Motion</span></h2>
+  </div>
+
+  <div class="lusaka-strip reveal">
+    <div class="ls-card">
+      <img class="ls-card-bg lc-1" src="Pictures/soweto.jpeg" alt="Soweto Market at dawn" />
+      <div class="ls-card-info"><div class="ls-card-title">The Market at Dawn</div><div class="ls-card-tag">Soweto Market, 05:30</div></div>
+    </div>
+    <div class="ls-card">
+      <img class="ls-card-bg lc-2" src="Pictures/cairo.jpeg" alt="Commuters on Cairo Road" />
+      <div class="ls-card-info"><div class="ls-card-title">Commuter Study</div><div class="ls-card-tag">Cairo Road, 07:15</div></div>
+    </div>
+    <div class="ls-card">
+      <img class="ls-card-bg lc-3" src="Pictures/redlight.jpeg" alt="Traffic at Northmead red light" />
+      <div class="ls-card-info"><div class="ls-card-title">Red Light, Northmead</div><div class="ls-card-tag">Evening Blessings</div></div>
+    </div>
+    <div class="ls-card">
+      <img class="ls-card-bg lc-4" src="Pictures/vendor.jpeg" alt="Corner vendor in Kabwata" />
+      <div class="ls-card-info"><div class="ls-card-title">The Corner Vendor</div><div class="ls-card-tag">Kabwata, 12:00</div></div>
+    </div>
+    <div class="ls-card">
+      <img class="ls-card-bg lc-5" src="Pictures/Blueafternoon.jpeg" alt="Blue afternoon in Kabulonga" />
+      <div class="ls-card-info"><div class="ls-card-title">Blue Afternoon</div><div class="ls-card-tag">Grt North Road, 15:45</div></div>
+    </div>
+    <div class="ls-card">
+      <img class="ls-card-bg lc-6" src="Pictures/corner.jpeg" alt="A quiet corner at Olympia" />
+      <div class="ls-card-info"><div class="ls-card-title">A Quiet Corner</div><div class="ls-card-tag">Levy Park, Dusk</div></div>
+    </div>
+  </div>
+
+  <div class="scroll-hint" style="padding-right:52px">
+    <div class="scroll-hint-line"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PHILOSOPHY STRIP
+═══════════════════════════════════════ -->
+<div class="philo-strip">
+  <div class="philo-inner">
+    <p class="philo-quote reveal">
+      "This is not about photography.<br>It is about <span>perspective</span>."
+    </p>
+    <div class="philo-by reveal reveal-delay-1">— Arthur Chipolomoka, Founder · p1cture7his · 2023</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     ARTICLES / VISUAL ESSAYS
+═══════════════════════════════════════ -->
+<section id="articles">
+  <div class="articles-header">
+    <div class="section-label reveal" style="margin-bottom:20px">Visual Essays</div>
+    <h2 class="reveal reveal-delay-1">Articles &<br><span class="c-gold">Essays</span></h2>
+    <p class="reveal reveal-delay-2">Where photography meets thought. Short reflections on seeing, being seen, and the space between.</p>
+  </div>
+
+  <div class="articles-grid reveal">
+    <div class="a-card">
+      <div class="a-card-top"><img class="a-card-top-bg at-1" src="Pictures/smartphone.jpeg" alt="Essay: Shooting with a Smartphone"/></div>
+      <div class="a-card-body">
+        <div class="a-date">January 2024 · Essay</div>
+        <h3 class="a-title">On Shooting With a Smartphone — And Not Being Sorry About It</h3>
+        <p class="a-excerpt">Vision is not a lens. It is an eye. It is the decision to stop, to notice, to frame.</p>
+      </div>
+      <div class="a-card-footer"><a href="#" class="a-read">Read Essay →</a></div>
+    </div>
+
+    <div class="a-card">
+      <div class="a-card-top"><img class="a-card-top-bg at-2" src="Pictures/lusaka2.jpeg" alt="Essay: Lusaka when nobody is performing"/></div>
+      <div class="a-card-body">
+        <div class="a-date">March 2024 · Street Notes</div>
+        <h3 class="a-title">What Lusaka Looks Like When Nobody Is Performing</h3>
+        <p class="a-excerpt">The city has a face it keeps for itself. These are photographs of that face.</p>
+      </div>
+      <div class="a-card-footer"><a href="#" class="a-read">Read Essay →</a></div>
+    </div>
+
+    <div class="a-card">
+      <div class="a-card-top"><img class="a-card-top-bg at-3" src="Pictures/seven.png" alt="Essay: The Seven—who we are"/></div>
+      <div class="a-card-body">
+        <div class="a-date">July 2024 · Identity</div>
+        <h3 class="a-title">The Seven: Who We Are and Why That Number Matters</h3>
+        <p class="a-excerpt">Seven is not just a number here. It is a commitment. Seven perspectives. One brand.</p>
+      </div>
+      <div class="a-card-footer"><a href="#" class="a-read">Read Essay →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════ -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-left">
+      <div class="section-label reveal" style="margin-bottom:20px">Get In Touch</div>
+      <h2 class="reveal reveal-delay-1">Let's<br><span class="hl-gold">Create</span><br>Something<br><span class="hl-sky">Real</span></h2>
+      <p class="contact-body reveal reveal-delay-2">
+        Whether you need portraits, fashion shoots, event coverage, or a full visual story — p1cture7his is here to bring perspective to your project.
+      </p>
+      <div class="contact-links reveal reveal-delay-2">
+        <a href="mailto:hello@p1cture7his.co.zm" class="c-link">
+          <div class="c-link-icon">@</div>
+          <div>
+            <div class="c-link-text">Email</div>
+            <div class="c-link-val">hello@p1cture7his.co.zm</div>
+          </div>
+        </a>
+        <a href="https://instagram.com/p1cture7his" class="c-link" target="_blank">
+          <div class="c-link-icon">IG</div>
+          <div>
+            <div class="c-link-text">Instagram</div>
+            <div class="c-link-val">@p1cture7his</div>
+          </div>
+        </a>
+        <a href="https://wa.me/260" class="c-link">
+          <div class="c-link-icon">WA</div>
+          <div>
+            <div class="c-link-text">WhatsApp</div>
+            <div class="c-link-val">Lusaka, Zambia</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-right reveal reveal-delay-1">
+      <div class="form-note">Send a Collaboration Request</div>
+      <form class="contact-form" action="#" method="POST">
+        <div class="cf-row">
+          <div class="cf-group">
+            <label class="cf-label" for="firstName">First Name</label>
+            <input id="firstName" name="firstName" class="cf-input" type="text" placeholder="Arthur" required autocomplete="given-name" />
+          </div>
+          <div class="cf-group">
+            <label class="cf-label" for="lastName">Last Name</label>
+            <input id="lastName" name="lastName" class="cf-input" type="text" placeholder="Chipolomoka" required autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="cf-group">
+          <label class="cf-label" for="email">Email</label>
+          <input id="email" name="email" class="cf-input" type="email" placeholder="you@example.com" required autocomplete="email" />
+        </div>
+        <div class="cf-group">
+          <label class="cf-label" for="projectType">Project Type</label>
+          <select id="projectType" name="projectType" class="cf-select cf-input">
+            <option>Portrait Session</option>
+            <option>Fashion Shoot</option>
+            <option>Event Coverage</option>
+            <option>Editorial / Magazine</option>
+            <option>Visual Essay / Story</option>
+            <option>Brand Collaboration</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="cf-group">
+          <label class="cf-label" for="vision">Tell us your vision</label>
+          <textarea id="vision" name="vision" class="cf-textarea" placeholder="Describe what you want to create..." required></textarea>
+        </div>
+        <button type="submit" class="cf-submit">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-logo">p<span class="one">1</span>cture<span class="seven">7</span>his</div>
+  <div class="foot-copy">© 2024 p1cture7his · Lusaka, Zambia · All rights reserved</div>
+  <div class="foot-links">
+    <a href="#perspective">About</a>
+    <a href="#stories">Stories</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR ──
+const cur = document.getElementById('cur');
+const ring = document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+(function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing);})();
+document.querySelectorAll('a,button,.series-card,.p-card,.ls-card,.a-card,.f-img').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cur.style.width='20px';cur.style.height='20px';ring.style.width='56px';ring.style.height='56px';});
+  el.addEventListener('mouseleave',()=>{cur.style.width='10px';cur.style.height='10px';ring.style.width='36px';ring.style.height='36px';});
+});
+
+// ── MOBILE MENU ──
+function toggleMenu(){document.getElementById('mobNav').classList.toggle('open');}
+
+// ── SCROLL REVEAL ──
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// ── NAV SCROLL ACTIVE ──
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.background =
+    window.scrollY > 80
+      ? 'rgba(8,8,8,0.96)'
+      : 'linear-gradient(to bottom, rgba(8,8,8,.92) 0%, transparent 100%)';
+});
+</script>
+</body>
+</html>
